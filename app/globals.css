@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F5F0E8;
+  --foreground: #282522;
+  --surface: #EDE6DA;
+  --surface-elevated: #FAF7F2;
+  --muted: #635C54;
+  --primary: #8C5551;
+  --primary-foreground: #F5F0E8;
+  --taupe: #C9BBA9;
+  --indigo: #27264D;
+  --indigo-soft: #3E3B7A;
+  --border: rgba(40, 37, 34, 0.14);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --font-display: var(--font-anton);
+  --font-sans: var(--font-inter-tight);
+  --font-serif: var(--font-instrument-serif);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter-tight), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--primary);
+  color: var(--background);
+}
+
+.font-display {
+  font-family: var(--font-anton), Impact, "Arial Narrow", sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.font-editorial-serif {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+}
+
+.editorial-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(40, 37, 34, 0.2) 0%,
+    rgba(140, 85, 81, 0.35) 50%,
+    rgba(40, 37, 34, 0.08) 100%
+  );
+}
